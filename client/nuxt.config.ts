@@ -5,6 +5,7 @@ import sitemap from "./sitemap"
 import gtm from "./gtm"
 
 export default defineNuxtConfig({
+    ssr:false,
     loglevel: process.env.NUXT_LOG_LEVEL || 'info',
     devtools: {enabled: true},
     css: ['~/scss/app.scss'],
