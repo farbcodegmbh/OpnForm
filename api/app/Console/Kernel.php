@@ -2,6 +2,7 @@
 
 namespace App\Console;
 
+use App\Models\Forms\FormSubmission;
 use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Foundation\Console\Kernel as ConsoleKernel;
 
@@ -25,7 +26,7 @@ class Kernel extends ConsoleKernel
     {
         $schedule->command('forms:database-cleanup')->hourly();
         $schedule->command('forms:integration-events-cleanup')->daily();
-        $schedule->command('model:prune', ['--model' => [\App\Models\Forms\FormSubmission::class]])->daily();
+        $schedule->command('model:prune', ['--model' => [FormSubmission::class]])->daily();
     }
 
     /**
