@@ -24,3 +24,6 @@ logs
 .env.*
 !.env.example
 !.env.docker
+
+# Vendored package (see vendor/query-builder-vue-3/VENDORED.md)
+!/vendor/query-builder-vue-3/dist/
